@@ -11,7 +11,7 @@ It seems to be fairly common in .NET applications using *AForge* to initialize a
     ...
     bitmap.UnlockBits(bitmapData);
 
-However, this approach does not work when using *Portable AForge*. To avoid unwanted over-use of the *Shim.Drawing* assembly most of its contents is declared `internal` i.e. it is **not** publicly exposed to other components. 
+However, this approach does not work when using *Portable AForge*! To avoid unwanted over-use of the *Shim.Drawing* assembly most of its API is declared `internal` i.e. it is **not** publicly exposed to other components. 
 
 Typical examples are the `LockBits` and `UnlockBits` methods in the `Bitmap` class which are minimal implementations solely intended to support the requirements of the *AForge* and *Accord* class libraries. To avoid that these methods are accidentally used from third-party applications, the methods are declared `internal`.
 
@@ -19,4 +19,4 @@ The above code snippet will thus not compile in a class library or application t
 
     UnmanagedImage unmanagedImage = UnmanagedImage.FromManagedImage(bitmap);
 
-No need to lock and unlock the bitmap via a temporary `BitmapData` object, simply construct the `UnmanagedImage` directly from the `Bitmap` object via the static `UnmanagedImage.FromManagedImage` method.
+Thus, no need to lock and unlock the bitmap via a temporary `BitmapData` object, simply construct the `UnmanagedImage` directly from the `Bitmap` object via the static `UnmanagedImage.FromManagedImage` method.
