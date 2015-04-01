@@ -2,7 +2,8 @@ It seems to be fairly common in .NET applications using AForge to initialize an 
 
     Bitmap bitmap;
     ...
-    BitmapData bitmapData = bitmap.LockBits(new Rectangle(0, 0, bitmap.Width, bitmap.Height),
+    BitmapData bitmapData = bitmap.LockBits(
+                new Rectangle(0, 0, bitmap.Width, bitmap.Height),
                 ImageLockMode.ReadOnly, bitmap.PixelFormat);
     UnmanagedImage unmanagedImage = new UnmanagedImage(bitmapData);
     ...
