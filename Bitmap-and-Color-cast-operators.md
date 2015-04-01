@@ -32,7 +32,7 @@ Here is a summary of the available cast operators on the supported platforms.
     public static explicit operator Android.Graphics.Bitmap(Bitmap);
     public static explicit operator Bitmap(Android.Graphics.Bitmap);
 
-Cast operators for `System.Drawing.Color` not available, since `System.Drawing.Color` class is available as a first-class citizen in *Xamarin Android*.
+Cast operators for `System.Drawing.Color` not available, since `System.Drawing.Color` struct is available as a first-class citizen in *Xamarin Android*.
 
 ### Xamarin iOS Unified API
 
