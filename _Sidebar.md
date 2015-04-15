@@ -1,4 +1,4 @@
-Purchase a commercial license of *Shim.Drawing* for *Android*, *iOS* or *Universal*/*Windows 8.1*/*Windows Phone (non-Silverlight) 8.1* for unlimited distribution of *Portable AForge* and *Accord* based applications on app stores!
+Purchase a commercial license of **Shim.Drawing** for *Android*, *iOS* or *Windows* for unlimited distribution of *Portable AForge* and *Accord* based applications on app stores!
 
 <table>
 <tr>
